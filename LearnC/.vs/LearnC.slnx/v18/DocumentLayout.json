@@ -3,12 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C5A337D9-DCA8-4869-A89D-D274CC9C0E51}|Echo\\Echo.vcxproj|C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\Echo\\Echo.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{C5A337D9-DCA8-4869-A89D-D274CC9C0E51}|Echo\\Echo.vcxproj|solutionrelative:Echo\\Echo.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\LinkedList\\Test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LinkedList\\Test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{287A83AC-55B1-4AE6-ADDA-83C97295286F}|HelloWorld\\HelloWorld.vcxproj|C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\HelloWorld\\HelloWorld.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{287A83AC-55B1-4AE6-ADDA-83C97295286F}|HelloWorld\\HelloWorld.vcxproj|solutionrelative:HelloWorld\\HelloWorld.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\LinkedList\\LinkedList.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LinkedList\\LinkedList.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\LinkedList\\LinkedList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LinkedList\\LinkedList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\LinkedList\\LinkedList.vcxproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LinkedList\\LinkedList.vcxproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\Echo\\Echo.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Echo\\Echo.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\HelloWorld\\HelloWorld.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HelloWorld\\HelloWorld.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,6 +43,58 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Test.c",
+              "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\LinkedList\\Test.c",
+              "RelativeDocumentMoniker": "LinkedList\\Test.c",
+              "ToolTip": "C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\LinkedList\\Test.c",
+              "RelativeToolTip": "LinkedList\\Test.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-04T21:46:45.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LinkedList.c",
+              "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\LinkedList\\LinkedList.c",
+              "RelativeDocumentMoniker": "LinkedList\\LinkedList.c",
+              "ToolTip": "C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\LinkedList\\LinkedList.c",
+              "RelativeToolTip": "LinkedList\\LinkedList.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-04T21:46:44.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LinkedList.h",
+              "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\LinkedList\\LinkedList.h",
+              "RelativeDocumentMoniker": "LinkedList\\LinkedList.h",
+              "ToolTip": "C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\LinkedList\\LinkedList.h",
+              "RelativeToolTip": "LinkedList\\LinkedList.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-04T21:46:44.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LinkedList.vcxproj",
+              "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\LinkedList\\LinkedList.vcxproj",
+              "RelativeDocumentMoniker": "LinkedList\\LinkedList.vcxproj",
+              "ToolTip": "C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\LinkedList\\LinkedList.vcxproj",
+              "RelativeToolTip": "LinkedList\\LinkedList.vcxproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000698|",
+              "WhenOpened": "2026-12-04T21:46:44.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Echo.c",
               "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\Echo\\Echo.c",
               "RelativeDocumentMoniker": "Echo\\Echo.c",
@@ -34,12 +102,11 @@
               "RelativeToolTip": "Echo\\Echo.c",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-11-11T23:12:10.657Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-11T23:12:10.657Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "HelloWorld.c",
               "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\LearnC\\HelloWorld\\HelloWorld.c",
               "RelativeDocumentMoniker": "HelloWorld\\HelloWorld.c",
@@ -47,8 +114,7 @@
               "RelativeToolTip": "HelloWorld\\HelloWorld.c",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-11-11T23:00:53.543Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-11T23:00:53.543Z"
             }
           ]
         }

@@ -1,7 +1,20 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\kstu1\\CSC2025-KStubbs\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81CE4F86-11A3-41F6-AC7B-C3BCBCD80938}|EXAM3\\EXAM3.vcxproj|C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\pricing.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81CE4F86-11A3-41F6-AC7B-C3BCBCD80938}|EXAM3\\EXAM3.vcxproj|solutionrelative:EXAM3\\pricing.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81CE4F86-11A3-41F6-AC7B-C3BCBCD80938}|EXAM3\\EXAM3.vcxproj|C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\geometry.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81CE4F86-11A3-41F6-AC7B-C3BCBCD80938}|EXAM3\\EXAM3.vcxproj|solutionrelative:EXAM3\\geometry.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81CE4F86-11A3-41F6-AC7B-C3BCBCD80938}|EXAM3\\EXAM3.vcxproj|C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\main.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81CE4F86-11A3-41F6-AC7B-C3BCBCD80938}|EXAM3\\EXAM3.vcxproj|solutionrelative:EXAM3\\main.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +22,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "main.asm",
+              "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\main.asm",
+              "RelativeDocumentMoniker": "EXAM3\\main.asm",
+              "ToolTip": "C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\main.asm",
+              "RelativeToolTip": "EXAM3\\main.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T22:01:04.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "pricing.asm",
+              "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\pricing.asm",
+              "RelativeDocumentMoniker": "EXAM3\\pricing.asm",
+              "ToolTip": "C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\pricing.asm",
+              "RelativeToolTip": "EXAM3\\pricing.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T22:00:59.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "geometry.asm",
+              "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\geometry.asm",
+              "RelativeDocumentMoniker": "EXAM3\\geometry.asm",
+              "ToolTip": "C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\geometry.asm",
+              "RelativeToolTip": "EXAM3\\geometry.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T22:00:48.915Z",
+              "EditorCaption": ""
             }
           ]
         }

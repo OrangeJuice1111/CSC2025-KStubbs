@@ -3,24 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\kstu1\\CSC2025-KStubbs\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C3615E7E-6F84-4C67-8028-92605E0A33BF}|CSC2025 project\\CSC2025 project.vcxproj|C:\\Users\\kstu1\\CSC2025-KStubbs\\CSC2025 project\\atoi.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{C3615E7E-6F84-4C67-8028-92605E0A33BF}|CSC2025 project\\CSC2025 project.vcxproj|solutionrelative:CSC2025 project\\atoi.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{81CE4F86-11A3-41F6-AC7B-C3BCBCD80938}|EXAM3\\EXAM3.vcxproj|C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\pricing.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81CE4F86-11A3-41F6-AC7B-C3BCBCD80938}|EXAM3\\EXAM3.vcxproj|solutionrelative:EXAM3\\pricing.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C3615E7E-6F84-4C67-8028-92605E0A33BF}|CSC2025 project\\CSC2025 project.vcxproj|C:\\Users\\kstu1\\CSC2025-KStubbs\\CSC2025 project\\itoa.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{C3615E7E-6F84-4C67-8028-92605E0A33BF}|CSC2025 project\\CSC2025 project.vcxproj|solutionrelative:CSC2025 project\\itoa.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{81CE4F86-11A3-41F6-AC7B-C3BCBCD80938}|EXAM3\\EXAM3.vcxproj|C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\geometry.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81CE4F86-11A3-41F6-AC7B-C3BCBCD80938}|EXAM3\\EXAM3.vcxproj|solutionrelative:EXAM3\\geometry.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C3615E7E-6F84-4C67-8028-92605E0A33BF}|CSC2025 project\\CSC2025 project.vcxproj|C:\\Users\\kstu1\\CSC2025-KStubbs\\CSC2025 project\\writeline.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{C3615E7E-6F84-4C67-8028-92605E0A33BF}|CSC2025 project\\CSC2025 project.vcxproj|solutionrelative:CSC2025 project\\writeline.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C3615E7E-6F84-4C67-8028-92605E0A33BF}|CSC2025 project\\CSC2025 project.vcxproj|C:\\Users\\kstu1\\CSC2025-KStubbs\\CSC2025 project\\readline.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{C3615E7E-6F84-4C67-8028-92605E0A33BF}|CSC2025 project\\CSC2025 project.vcxproj|solutionrelative:CSC2025 project\\readline.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C3615E7E-6F84-4C67-8028-92605E0A33BF}|CSC2025 project\\CSC2025 project.vcxproj|C:\\Users\\kstu1\\CSC2025-KStubbs\\CSC2025 project\\main.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{C3615E7E-6F84-4C67-8028-92605E0A33BF}|CSC2025 project\\CSC2025 project.vcxproj|solutionrelative:CSC2025 project\\main.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{81CE4F86-11A3-41F6-AC7B-C3BCBCD80938}|EXAM3\\EXAM3.vcxproj|C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\main.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81CE4F86-11A3-41F6-AC7B-C3BCBCD80938}|EXAM3\\EXAM3.vcxproj|solutionrelative:EXAM3\\main.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,67 +30,41 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "atoi.asm",
-              "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\CSC2025 project\\atoi.asm",
-              "RelativeDocumentMoniker": "CSC2025 project\\atoi.asm",
-              "ToolTip": "C:\\Users\\kstu1\\CSC2025-KStubbs\\CSC2025 project\\atoi.asm",
-              "RelativeToolTip": "CSC2025 project\\atoi.asm",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "main.asm",
+              "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\main.asm",
+              "RelativeDocumentMoniker": "EXAM3\\main.asm",
+              "ToolTip": "C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\main.asm",
+              "RelativeToolTip": "EXAM3\\main.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-11-30T05:59:46.559Z",
+              "WhenOpened": "2026-12-04T22:01:04.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "pricing.asm",
+              "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\pricing.asm",
+              "RelativeDocumentMoniker": "EXAM3\\pricing.asm",
+              "ToolTip": "C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\pricing.asm",
+              "RelativeToolTip": "EXAM3\\pricing.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T22:00:59.493Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "itoa.asm",
-              "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\CSC2025 project\\itoa.asm",
-              "RelativeDocumentMoniker": "CSC2025 project\\itoa.asm",
-              "ToolTip": "C:\\Users\\kstu1\\CSC2025-KStubbs\\CSC2025 project\\itoa.asm",
-              "RelativeToolTip": "CSC2025 project\\itoa.asm",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "geometry.asm",
+              "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\geometry.asm",
+              "RelativeDocumentMoniker": "EXAM3\\geometry.asm",
+              "ToolTip": "C:\\Users\\kstu1\\CSC2025-KStubbs\\EXAM3\\geometry.asm",
+              "RelativeToolTip": "EXAM3\\geometry.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-11-30T05:59:33.873Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "writeline.asm",
-              "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\CSC2025 project\\writeline.asm",
-              "RelativeDocumentMoniker": "CSC2025 project\\writeline.asm",
-              "ToolTip": "C:\\Users\\kstu1\\CSC2025-KStubbs\\CSC2025 project\\writeline.asm",
-              "RelativeToolTip": "CSC2025 project\\writeline.asm",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-11-30T05:59:20.573Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "readline.asm",
-              "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\CSC2025 project\\readline.asm",
-              "RelativeDocumentMoniker": "CSC2025 project\\readline.asm",
-              "ToolTip": "C:\\Users\\kstu1\\CSC2025-KStubbs\\CSC2025 project\\readline.asm",
-              "RelativeToolTip": "CSC2025 project\\readline.asm",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-11-30T05:59:12.515Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "main.asm",
-              "DocumentMoniker": "C:\\Users\\kstu1\\CSC2025-KStubbs\\CSC2025 project\\main.asm",
-              "RelativeDocumentMoniker": "CSC2025 project\\main.asm",
-              "ToolTip": "C:\\Users\\kstu1\\CSC2025-KStubbs\\CSC2025 project\\main.asm",
-              "RelativeToolTip": "CSC2025 project\\main.asm",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-11-20T22:02:47.25Z",
+              "WhenOpened": "2026-12-04T22:00:48.915Z",
               "EditorCaption": ""
             }
           ]

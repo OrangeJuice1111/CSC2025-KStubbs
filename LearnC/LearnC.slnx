@@ -3,6 +3,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Echo/Echo.vcxproj" />
-  <Project Path="HelloWorld/HelloWorld.vcxproj" />
+  <Project Path="../../../../../../CSC2025-KStubbs/LearnC/Echo/Echo.vcxproj" Id="c5a337d9-dca8-4869-a89d-d274cc9c0e51" />
+  <Project Path="../../../../../../CSC2025-KStubbs/LearnC/HelloWorld/HelloWorld.vcxproj" Id="287a83ac-55b1-4ae6-adda-83c97295286f" />
+  <Project Path="../../../../../../CSC2025-KStubbs/LearnC/LinkedList/LinkedList.vcxproj" Id="85938b57-1407-4c88-9bea-534986562f7a" />
 </Solution>
